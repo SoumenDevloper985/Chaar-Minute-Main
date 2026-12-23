@@ -1,7 +1,9 @@
 # Chaar Minute · चार मिनट
+
 [![CI](https://github.com/SoumenDevloper985/Chaar-Minute-Main/actions/workflows/ci.yml/badge.svg)](https://github.com/SoumenDevloper985/Chaar-Minute-Main/actions/workflows/ci.yml) ![Live on AWS ap-south-1](https://img.shields.io/badge/live-AWS%20ap--south--1-ff9900) ![MIT](https://img.shields.io/badge/licence-MIT-blue)
 
-![Chaar Minute: one tap, a neighbour on foot, a voice that never stops](web/public/icons/og-v2.png)
+![Chaar Minute: one tap, a neighbour on foot, a voice that never stops](chaar-minute-main/web/public/icons/og-v2.png)
+
 
 **Winter is when hearts stop most, and when help arrives slowest. Chaar Minute closes the four minutes in between.**
 
